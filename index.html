@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NIKI SHOP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <div class="in">
+  <div class="nav">
+   <a class="logo" href="#home">NIKI <span>SHOP</span></a>
+   <nav aria-label="Shops"><a href="#cleaning">Cleaning</a><a href="#perfume">Perfume</a></nav>
+  </div>
+ </div>
+</header>
+
+<main id="homeView">
+ <div class="doors">
+  <a class="door c" href="#cleaning">
+   <div><div class="ey">WASHWISE cleaning</div><h2>Clean home, lovely scent, one easy order.</h2><p>Plant-based cleaners with a patented formula — floor, dish, laundry, multi-purpose and solar panel care.</p></div>
+   <div class="stack" id="heroPics" aria-hidden="true"></div>
+   <span class="go">Order cleaning products →</span>
+  </a>
+  <a class="door p" href="#perfume">
+   <div><div class="ey">NIKI PARFUM</div><h2>A Fragrance That Defines You.</h2><p>Discover your signature scent. Experience elegance, confidence, and timeless beauty in every spray.</p></div>
+   <img id="doorParfum" alt="NIKI Parfum bottle and gift box">
+   <span class="go">EXPLORE OUR SCENTS</span>
+  </a>
+ </div>
+</main>
+
+<div class="pview" id="cleanHero">
+ <div class="band" style="background:var(--head);padding-block:24px 30px">
+  <div class="in hero" style="padding:0">
+   <div>
+    <button class="backhome" data-home>← All shops</button>
+    <h1>Clean home, lovely scent, one easy order.</h1>
+    <p>Plant-based WASHWISE cleaners with a patented formula. Pick your products, then send your order in a minute.</p>
+    <div class="badges"><span>EU SRS Organic</span><span>Patent I810906</span><span>&gt;97% biodegradable</span><span>2024 Gold awards</span></div>
+   </div>
+   <div class="stack" id="heroPics2" aria-hidden="true"></div>
+  </div>
+ </div>
+</div>
+<div class="pview" id="parfumHero">
+ <div class="band" style="padding-bottom:0">
+  <div class="in">
+   <button class="backhome" data-home>← All shops</button>
+   <div class="phero">
+    <div class="ey">NIKI PARFUM</div>
+    <h1>A Fragrance That Defines You.</h1>
+    <p>Discover your signature scent. Experience elegance, confidence, and timeless beauty in every spray.</p>
+    <a href="#shop" id="exploreLink">EXPLORE OUR SCENTS</a>
+   </div>
+  </div>
+ </div>
+</div>
+
+<section class="band pview" id="shop">
+ <div class="in">
+  <div class="shead">
+   <div><h2 id="shopTitle">Order online</h2><p>Choose your products and sizes. Prices are in Philippine Peso and exclude 12% VAT.</p></div>
+   <div class="filters" id="filters" role="group" aria-label="Filter products"></div>
+  </div>
+  <div class="shop">
+   <div class="grid" id="grid" aria-label="Products"></div>
+   <aside id="cart" aria-label="Your order">
+    <div class="ahead"><h3 id="atitle">Your order</h3><button class="close" id="closeCart" aria-label="Close order">×</button></div>
+    <div id="cartView" style="display:contents">
+     <div class="items" id="items"></div>
+     <div class="tot" id="tot"></div>
+     <button class="cta" id="toCheckout" disabled>Continue to details</button>
+    </div>
+    <form id="form" novalidate style="display:none">
+     <button type="button" class="back" id="backCart">← Back to order</button>
+     <label>Company / business name<input class="f" name="company" autocomplete="organization"></label>
+     <label><span>Contact person <i>*</i></span><input class="f" name="name" required autocomplete="name"></label>
+     <label><span>Mobile number <i>*</i></span><input class="f" name="phone" type="tel" required autocomplete="tel" inputmode="tel"></label>
+     <label>Email<input class="f" name="email" type="email" autocomplete="email"></label>
+     <label><span>Delivery address <i>*</i></span><textarea name="address" required autocomplete="street-address"></textarea></label>
+     <label>Preferred delivery date<input class="f" name="date" type="date"></label>
+     <label>Notes<textarea name="notes" placeholder="e.g. TIN for invoice, landmark, best time to call"></textarea></label>
+     <p class="err" id="err" role="alert"></p>
+     <p class="note">Prices exclude 12% VAT. Shipping is quoted separately based on your location and order size. Payment by GCash or InstaPay — the QR code appears after you place the order.</p>
+     <button class="cta" style="margin:0" type="submit">Place order</button>
+    </form>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section class="band about pview" id="awards">
+ <div class="in">
+  <p class="kick">Why WASHWISE</p>
+  <h2>One patented formula. Proven, certified, award-winning.</h2>
+  <div class="tiles">
+   <div class="tile"><b>Patent</b><h3>Small-molecule water clusters</h3><p>Taiwan Invention Patent I810906, valid to 2042. Smaller water clusters penetrate deeper for stronger cleaning.</p></div>
+   <div class="tile"><b>95%</b><h3>Food-grade ingredients</h3><p>Coconut-oil base, no chemical additives — antibacterial yet gentle on skin.</p></div>
+   <div class="tile"><b>&gt;97%</b><h3>Biodegradable</h3><p>SGS-verified and greywater-safe — rinse water can go straight down the drain.</p></div>
+   <div class="tile"><b>1 → many</b><h3>One formula, many uses</h3><p>Degreasing, antibacterial, deodorizing, descaling and pesticide-residue removal.</p></div>
+  </div>
+  <div class="two">
+   <div><h3>Certifications</h3><div class="chips"><span>EU SRS Organic</span><span>Taiwan Halal</span><span>Taiwan Green Mark</span><span>ISO 9001:2015</span><span>Patent I810906</span></div></div>
+   <div><h3>2024 international invention awards</h3>
+    <ul class="awards"><li>Tokyo World Genius Invention Expo — Gold Medal + Special Award</li><li>Malaysia ITEX — Gold Medal + Thailand &amp; Hong Kong Special Awards</li><li>Malaysia MTE SDG — Gold Medal + Special Award</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<footer class="band" id="contact" style="padding-block:18px">
+ <div class="in foot">
+  <div><button class="owner" id="openAdm">Shop admin (add products)</button></div>
+ </div>
+</footer>
+
+<button class="bar" id="bar"><span><span class="c" id="barCount">0</span>View order</span><span id="barTotal">₱0.00</span></button>
+
+<div class="ov" id="done" role="dialog" aria-modal="true" aria-labelledby="doneT">
+ <div class="dlg">
+  <h2 id="doneT">Order ready</h2>
+  <div class="ono" id="ono"></div>
+  <p id="doneMsg"></p>
+  <div class="pay">
+   <img src="" id="payQr" alt="GCash and InstaPay QR code">
+   <div><h3>Pay with GCash or InstaPay</h3>
+    <ol><li>Open GCash or any InstaPay bank app and scan this QR.</li><li>Pay <b id="payTotal"></b> (shipping fee will be confirmed separately).</li><li>Write <b id="payRef"></b> in the message / note.</li><li>Email your receipt screenshot to alisharosesamia90@gmail.com.</li></ol>
+    <p class="note" style="margin-top:6px">Account name: RO*****Y S. · Transfer fees may apply. Tap the QR to enlarge. Paying on this phone? Take a screenshot, then use “Upload QR” in GCash.</p></div>
+  </div>
+  <pre id="summary"></pre>
+  <div class="btns"><a class="btn p" id="mail" href="#">Email this order</a><button class="btn" id="copy">Copy order</button><button class="btn" id="newOrder">Start a new order</button></div>
+  <p class="note" style="margin-top:12px">Send to: alisharosesamia90@gmail.com</p>
+ </div>
+</div>
+
+<div class="ov" id="adm" role="dialog" aria-modal="true" aria-labelledby="admT" lang="en">
+ <div class="dlg">
+  <div class="ah"><h2 id="admT" style="font-size:26px;margin:0">Shop admin</h2><button class="btn" id="closeAdm">Close</button></div>
+  <div class="ab" id="admBody"></div>
+ </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
